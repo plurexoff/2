@@ -1,0 +1,6 @@
+kivy==2.3.0
+kivy-garden==0.1.5
+matplotlib==3.8.0
+plyer==2.1.0
+buildozer==1.5.0
+cython==0.29.36
